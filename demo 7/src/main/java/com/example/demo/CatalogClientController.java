@@ -1,6 +1,5 @@
 package com.example.demo;
 
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpEntity;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.ResponseEntity;
@@ -15,8 +14,11 @@ import org.springframework.web.client.RestTemplate;
 @RestController
 public class CatalogClientController {
 
-    @Autowired
-    private OAuth2AuthorizedClientManager authorizedClientManager;
+    private final OAuth2AuthorizedClientManager authorizedClientManager;
+
+    public CatalogClientController(OAuth2AuthorizedClientManager authorizedClientManager) {
+        this.authorizedClientManager = authorizedClientManager;
+    }
 
     @GetMapping("/call-catalog")
     public String callCatalog() {
@@ -26,6 +28,7 @@ public class CatalogClientController {
                 .build();
         OAuth2AuthorizedClient client = authorizedClientManager.authorize(request);
 
+        assert client != null;
         String token = client.getAccessToken().getTokenValue();
 
         HttpHeaders headers = new HttpHeaders();
@@ -49,6 +52,7 @@ public class CatalogClientController {
                 .principal("catalog-client")
                 .build();
         OAuth2AuthorizedClient client = authorizedClientManager.authorize(request);
+        assert client != null;
         String token = client.getAccessToken().getTokenValue();
 
         HttpHeaders headers = new HttpHeaders();
