@@ -2,7 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/keycloak-oauth2-demo.iml" filepath="$PROJECT_DIR$/.idea/keycloak-oauth2-demo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/demo 7/Catalog Client.iml" filepath="$PROJECT_DIR$/demo 7/Catalog Client.iml" />
+      <module fileurl="file://$PROJECT_DIR$/demo 6/Product Catalog.iml" filepath="$PROJECT_DIR$/demo 6/Product Catalog.iml" />
     </modules>
   </component>
 </project>
