@@ -19,6 +19,8 @@ keycloak-oauth2-demo/demo 6/src/main/resources/application.properties
 *.iws
 *.iml
 *.ipr
+out/
+.DS_Store
 
 ### NetBeans ###
 /nbproject/private/
