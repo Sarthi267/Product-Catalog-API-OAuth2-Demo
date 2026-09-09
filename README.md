@@ -6,7 +6,7 @@ This project is an intro into Keycloak and microservices as it uses two projects
 This project features a product catalog API and a catalog client. The client authenticates with Keycloak using the client ID and secret. Once Keycloak issues a token, the user can use the client to POST a product to the API. The API then validates the token and saves the product. The client can also GET request the API with a fresh token and retrieve the data. 
 ***
 ### Prerequisites
-- Java 21  
+- Java 25  
 - Maven
 - Docker Desktop (https://docker.com/products/docker-desktop)
 - Keycloak
